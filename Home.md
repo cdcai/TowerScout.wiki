@@ -6,6 +6,15 @@ TowerScout is a local Windows application that helps a person review aerial or
 satellite images for possible cooling towers. Its results are suggestions for
 human review, not confirmed cooling-tower locations.
 
+## Watch The Demo
+
+**[Watch the TowerScout demo (about 6 minutes)](Demo-Video-And-Written-Walkthrough#watch-the-demo)**
+
+See TowerScout in use, then follow the setup pages below. The demo page also
+includes a written walkthrough.
+
+## Choose Your Setup
+
 You make three independent choices:
 
 1. **Docker or Podman** runs TowerScout in a Linux container.
