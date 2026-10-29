@@ -120,22 +120,34 @@ address bar, type `powershell`, and press **Enter**. Commands beginning with
 
 Paste exactly one setup command:
 
+### Docker CPU
+
 ```powershell
-# Docker CPU
 .\setup-towerscout.cmd -Engine docker -Gpu off
+```
 
-# Docker NVIDIA GPU
+### Docker NVIDIA GPU
+
+```powershell
 .\setup-towerscout.cmd -Engine docker -Gpu on
+```
 
-# Podman CPU
+### Podman CPU
+
+```powershell
 .\setup-towerscout.cmd -Engine podman -Gpu off
+```
 
-# Podman NVIDIA GPU, after the CDI check passes
+### Podman NVIDIA GPU
+
+Use this only after the CDI check in [NVIDIA GPU Setup](NVIDIA-GPU-Setup) passes.
+
+```powershell
 .\setup-towerscout.cmd -Engine podman -Gpu on
 ```
 
-The lines beginning with `#` are labels, not commands. Copy only the command
-under your choice. Keep the window open. Setup verifies package information,
+Copy only the command for your chosen engine and processing mode. Each code
+block's copy button copies that one command. Keep the window open. Setup verifies package information,
 imports the Model & Data ZIP, downloads the digest-pinned container image,
 starts TowerScout, and normally opens `http://localhost:5000`.
 
@@ -188,12 +200,19 @@ qualification work, not an end-user prerequisite.
 From PowerShell in the extracted application folder, stop with the engine you
 chose:
 
+### Docker
+
 ```powershell
 .\scripts\stop.cmd -Engine docker
+```
+
+### Podman
+
+```powershell
 .\scripts\stop.cmd -Engine podman
 ```
 
-Use only one line. Normal stop keeps engine-specific **named volumes**,
+Run only the command for your engine. Normal stop keeps engine-specific **named volumes**,
 engine-managed storage containing configuration, imported assets, sessions,
 temporary review data, caches, and logs. Docker and Podman have separate
 storage. Export important results before stopping; do not treat internal

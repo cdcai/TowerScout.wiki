@@ -61,8 +61,15 @@ stopped.
 
 Run only the line for your engine:
 
+### Docker
+
 ```powershell
 .\scripts\status.cmd -Engine docker -Port 5000
+```
+
+### Podman
+
+```powershell
 .\scripts\status.cmd -Engine podman -Port 5000
 ```
 
@@ -97,8 +104,15 @@ and [dataset restoration instructions](https://github.com/cdcai/TowerScout/blob/
 
 Run only the line for your engine:
 
+### Docker
+
 ```powershell
 .\scripts\stop.cmd -Engine docker
+```
+
+### Podman
+
+```powershell
 .\scripts\stop.cmd -Engine podman
 ```
 
