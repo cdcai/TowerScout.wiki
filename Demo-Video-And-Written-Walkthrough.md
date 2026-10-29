@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/b5b764a5-c293-4b5a-b4f1-30fe5da6cf3c
+
 # Demo Video And Written Walkthrough
 
 > **Applies to:** [supported release v0.1.3-rc.1](https://github.com/cdcai/TowerScout/releases/tag/v0.1.3-rc.1). **Guide updated:** 2026-10-28.
